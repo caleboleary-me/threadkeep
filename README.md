@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Assets/Threadkeep.png" width="112" alt="Threadkeep app icon" />
+</p>
+
 <h1 align="center">Threadkeep</h1>
 <p align="center">Your conversations, yours to keep.</p>
 <p align="center">macOS 14+ · Apple Silicon &amp; Intel · MIT licence</p>
@@ -14,7 +18,7 @@ Threadkeep is a native macOS utility for exporting your locally stored iMessage 
 
 ![Export complete](docs/figma/export-complete.png)
 
-These are original light-mode Figma frame exports at 3× resolution, using fictional example data. The design previews retain the original window title, “Export Messages”; the released app is named Threadkeep.
+These are original light-mode Figma frame exports at 3× resolution with transparent backgrounds, using fictional example data. The design previews retain the original window title, “Export Messages”; the released app is named Threadkeep.
 
 ## Features
 
