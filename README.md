@@ -1,24 +1,20 @@
-<p align="center">
-  <img src="Assets/Threadkeep.png" width="112" alt="Threadkeep app icon" />
-</p>
-
 <h1 align="center">Threadkeep</h1>
 <p align="center">Your conversations, yours to keep.</p>
 <p align="center">macOS 14+ · Apple Silicon &amp; Intel · MIT licence</p>
 
 Threadkeep is a native macOS utility for exporting your locally stored iMessage and SMS conversations to CSV, plain text or standalone HTML. It works entirely on your Mac without accounts, analytics, network requests or third-party dependencies.
 
-## Screenshots
+## Design previews
 
-![Threadkeep welcome screen](docs/screenshots/welcome.png)
+![Threadkeep welcome screen](docs/figma/welcome.png)
 
 | Choose a conversation | Configure your export |
 | --- | --- |
-| ![Conversation picker with fictional contacts](docs/screenshots/conversations.png) | ![Export options with fictional contact](docs/screenshots/export-options.png) |
+| ![Conversation picker with fictional contacts](docs/figma/conversations.png) | ![Export options](docs/figma/export-options.png) |
 
-![Export options in dark mode](docs/screenshots/dark-mode.png)
+![Export complete](docs/figma/export-complete.png)
 
-All screenshots use synthetic contacts and message counts. No private conversation data is included.
+These are original light-mode Figma frame exports at 3× resolution, using fictional example data. The design previews retain the original window title, “Export Messages”; the released app is named Threadkeep.
 
 ## Features
 
@@ -87,14 +83,16 @@ The build requires a compatible macOS SDK. An optional `SIGN_IDENTITY` environme
 - `Sources/` — SwiftUI screens, application state, styling and the SQLite export layer.
 - `Resources/` — app metadata.
 - `Assets/` — app icon.
-- `Scripts/` — build, test, packaging, icon and screenshot tools.
+- `Scripts/` — build, test, packaging and icon tools.
 - `Tests/` — tests using a fully synthetic SQLite fixture.
-- `docs/screenshots/` — reproducible screenshots containing only demo data.
+- `docs/figma/` — original Figma frame exports containing only demo data.
 
 ## Contributing
 
 Bug reports and pull requests are welcome. Please never attach a real Messages database, exported transcript, or private contact details to an issue. Use fictional or anonymised examples.
 
-## Licence
+## Credits and licence
 
-[MIT](LICENSE).
+Created and maintained by [Caleb O’Leary](https://github.com/caleboleary-me).
+
+Copyright © 2026 Caleb O’Leary. Released under the [MIT licence](LICENSE). Copies and substantial portions of the software must retain the copyright and licence notice.
